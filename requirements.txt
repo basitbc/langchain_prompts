@@ -1,0 +1,4 @@
+langchain
+langchain_OpenAI
+python_dotenv
+streamlit
